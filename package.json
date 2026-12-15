@@ -1,0 +1,18 @@
+{
+  "name": "flux-orbit-xray",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Run Xray-core (VLESS over WebSocket / XHTTP) behind Flux Orbit's single HTTPS app port",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node scripts/fetch-xray.js",
+    "postinstall": "node scripts/fetch-xray.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
